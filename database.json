@@ -1,0 +1,32 @@
+{
+  "users": [
+    {
+      "username": "eco_warrior",
+      "password": "$2b$10$EutpReMVbrusGog9JRDnt.gGFx4fX/MCYnd0GVGcnHeakgz1UC.pe"
+    },
+    {
+      "username": "pejuang_bumi",
+      "password": "$2b$10$zZnFSbmAhKKmcDJh5eyUUOUeUKoMjHAz0hwiXAQyH5dtYnyR93QN6"
+    }
+  ],
+  "activities": [
+    {
+      "id": "ACT-1781968096285",
+      "userId": "eco_warrior",
+      "activityType": "cycling",
+      "durationOrQty": 30,
+      "carbonSaved": 4500,
+      "ecoPoints": 60,
+      "createdAt": "2026-06-20T15:08:16.285Z"
+    },
+    {
+      "id": "ACT-1781970502943",
+      "userId": "pejuang_bumi",
+      "activityType": "cycling",
+      "durationOrQty": 30,
+      "carbonSaved": 4500,
+      "ecoPoints": 60,
+      "createdAt": "2026-06-20T15:48:22.943Z"
+    }
+  ]
+}
